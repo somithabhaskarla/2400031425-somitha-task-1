@@ -1,0 +1,51 @@
+body {
+    background-color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+.form-container {
+    background-color: orange;
+    width: 450px;
+    margin: 40px auto;
+    padding: 25px;
+    border-radius: 8px;
+    border: 2px solid #000;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+input, select {
+    padding: 8px;
+    width: 95%;
+    margin-top: 5px;
+}
+
+.gender-box {
+    margin-top: 5px;
+}
+
+button {
+    margin-top: 15px;
+    padding: 10px;
+    background-color: white;
+    border: 1px solid black;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #f3f3f3;
+}
